@@ -1,0 +1,28 @@
+class Smartphone:
+    def _init_(self, brand, model, price):
+        self.brand = brand
+        self.model = model
+        self.price = price
+
+    def display_info(self):
+        print(f"Smartphone: {self.brand} {self.model} - ${self.price}")
+
+#Activity 2: Polymorphism Challenge
+
+class Car:
+    def move(self):
+        print("Driving 🚗")
+
+class Plane:
+    def move(self):
+        print("Flying ✈")
+
+#Usage example
+phone = Smartphone("Apple", "iPhone 14", 999)
+phone.display_info()
+
+car = Car()
+plane = Plane()
+
+car.move()    # Output: Driving 🚗
+plane.move()  # Output: Flying ✈
